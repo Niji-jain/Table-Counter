@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.counter-container {
+  text-align: center;
+  padding: 50px;
+}
+
+.counter-container h1 {
+  margin-bottom: 40px;
+}
+
+.counter-box {
+  padding: 30px;
+}
+
+.counter-box h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
